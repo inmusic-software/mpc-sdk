@@ -1,0 +1,10 @@
+Placeholder. Save programs / kits from MPC into this folder, then delete this file.
+
+Program files are written by MPC itself (they are not hand-authored):
+
+    Kit-Trap-SDK Minimal Kit.xpm        program file
+    Kit-Trap-SDK Minimal Kit.sxq        optional demo sequence (same base name)
+    [Previews]/Kit-Trap-SDK Minimal Kit.xpm.wav   optional audition preview
+
+Keep the samples a program uses inside this expansion folder so the program
+still loads after the expansion is copied to another machine or drive.

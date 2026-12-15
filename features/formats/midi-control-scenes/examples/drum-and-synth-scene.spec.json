@@ -1,0 +1,19 @@
+{
+    "base": "defaults",
+    "mappings": [
+        {"control": "Pad 1",  "banks": ["A"], "channel": 10, "note": 36, "velocity": true, "aftertouch": "off"},
+        {"control": "Pad 2",  "banks": ["A"], "channel": 10, "note": 38, "velocity": true, "aftertouch": "off"},
+        {"control": "Pad 3",  "banks": ["A"], "channel": 10, "note": 42, "velocity": true, "aftertouch": "off"},
+        {"control": "Pad 4",  "banks": ["A"], "channel": 10, "note": 46, "velocity": true, "aftertouch": "off"},
+
+        {"control": "Q-Link 1", "banks": "all", "channel": 1, "cc": 74, "touch_note": 0},
+        {"control": "Q-Link 2", "banks": "all", "channel": 1, "cc": 71, "low": 20, "high": 100},
+        {"control": "Q-Link 3", "banks": "all", "channel": 1, "cc": 21, "mode": "relative", "low": 63, "high": 65},
+
+        {"control": "Step Seq", "channel": 1, "cc": 80, "toggle": true, "led": "midi"},
+        {"control": "Copy", "unmap": true},
+
+        {"control": "XYFX X-Axis", "channel": 1, "cc": 16},
+        {"control": "XYFX Y-Axis", "channel": 1, "cc": 17}
+    ]
+}

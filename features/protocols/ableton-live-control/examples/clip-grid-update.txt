@@ -1,0 +1,74 @@
+# Clip grid update
+#
+# CONSTRUCTED EXAMPLE - built by hand from the protocol specification and checked
+# against mpc_live_control.py (run it to regenerate the TX lines). It is not a
+# capture from a real unit.
+#
+# Unit: MPC-family, model ID 3B, handshake already complete.
+# Scenario: a session with two scenes. Track 0 "Drums" is a MIDI instrument track holding
+# clip "Beat A" (stopped) in scene 0 and an unnamed clip that is playing in
+# scene 1. The host then receives a touch on the scene-0 slot.
+# See ../docs/message-reference.md.
+
+# --- host -> MPC -------------------------------------------------------------
+
+# Scene count = 2. MUST come first: it resets every slot (rows 0-1 -> empty,
+# rows 2-7 -> no slot).
+TX  B0 08 02
+#   B0        CC, channel 1
+#      08     scene count
+#         02  two scene rows exist
+
+# Track 0 type = 4 (MIDI track with instrument)
+TX  90 08 04
+#   90        Note On, channel 1
+#      08     track type, column 0
+#         04  type
+
+# Track 0 name "Drums" and RGB colour, two commands in one SysEx.
+TX  F0 47 00 3B 10 00 00 00 05 44 72 75 6D 73 11 00 00 7F 1B 1B F7
+#   F0 47 00 3B                             header: Akai, device 00, model 3B
+#               10                          set text
+#                  00 00                    item 0000 = track 0
+#                        00 05              length 5
+#                              44 72 75 6D 73   "Drums"
+#                                             11            set colour
+#                                                00 00      item 0000 = track 0
+#                                                      7F 1B 1B   R G B, 7 bits each (FE 36 36)
+
+# Clip (column 0, row 0): index 0 -> note 18. State 2 = ready (has clip, stopped).
+TX  90 18 02
+# Its colour: palette index 22 (0x16)
+TX  B0 18 16
+# Its name "Beat A": item 0010 + 0
+TX  F0 47 00 3B 10 00 10 00 06 42 65 61 74 20 41 F7
+
+# Clip (column 0, row 1): index 8 -> note 20. State 4 = playing.
+TX  90 20 04
+# Its colour: palette index 13 (0x0D)
+TX  B0 20 0D
+
+# Track 0 play progress = 64/127 (drawn on the playing slot)
+TX  B0 00 40
+
+# Track 0 selected, scene 0 selected -> slot (0,0) is drawn as selected
+TX  90 00 7F
+TX  90 60 7F
+
+# Tempo and song position, two set-text commands in one SysEx
+TX  F0 47 00 3B 10 03 00 00 06 31 32 30 2E 30 30 10 03 10 00 05 31 3A 31 3A 31 F7
+#               10 03 00 00 06 "120.00"     item 0300 = tempo
+#                                             10 03 10 00 05 "1:1:1"   item 0310 = position
+
+# --- MPC -> host -------------------------------------------------------------
+
+# The user touches the slot at column 0, row 0 and lifts the finger.
+RX  90 18 7F
+RX  80 18 00
+# MPC does not change the slot itself. The host launches the clip and reports
+# the new states:
+TX  90 18 03
+#         03  will play (queued)
+# ...and at the launch quantisation boundary:
+TX  90 18 04
+TX  90 20 02

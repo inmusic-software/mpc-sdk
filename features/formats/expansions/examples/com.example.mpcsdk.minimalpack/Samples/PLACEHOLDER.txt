@@ -1,0 +1,10 @@
+Placeholder. Put sample files here (for example .wav), then delete this file.
+
+Suggested naming with the "-" separator declared in Expansion.xml:
+
+    Kick-808-Deep Boom.wav
+    Snare-Trap-Tight Crack.wav
+    Loop-Hiphop-Dusty Break 90bpm.wav
+
+Everything before the last "-" becomes browser grouping and tags; the last
+part is the display name. See ../../../docs/file-naming-and-tags.md

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<MPCVObject>
+  <Program type="Drum">
+    <ProgramName>minimal-drum-legacy</ProgramName>
+    <Instruments>
+      <Instrument number="1">
+        <LowNote>0</LowNote>
+        <HighNote>127</HighNote>
+        <Layers>
+          <Layer number="1">
+            <Active>True</Active>
+            <VelStart>0</VelStart>
+            <VelEnd>127</VelEnd>
+            <SampleName>Kick</SampleName>
+            <SampleFile></SampleFile>
+          </Layer>
+        </Layers>
+      </Instrument>
+      <Instrument number="2">
+        <LowNote>0</LowNote>
+        <HighNote>127</HighNote>
+        <Layers>
+          <Layer number="1">
+            <Active>True</Active>
+            <VelStart>0</VelStart>
+            <VelEnd>127</VelEnd>
+            <SampleName>Snare</SampleName>
+            <SampleFile></SampleFile>
+          </Layer>
+        </Layers>
+      </Instrument>
+    </Instruments>
+  </Program>
+</MPCVObject>

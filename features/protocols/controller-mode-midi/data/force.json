@@ -1,0 +1,907 @@
+{
+  "map": "force",
+  "models": [
+    {
+      "name": "Force",
+      "model_id": 64
+    }
+  ],
+  "legacy_models_sharing_this_map": [],
+  "family": "force",
+  "pads": {
+    "count": 64,
+    "layout": "8x8",
+    "notes": [
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61
+    ],
+    "rgb_ids": [
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "qlinks": 8,
+  "qlink_layout": "row_8",
+  "crossfader": true,
+  "presence_confirmed": false,
+  "controls": [
+    {
+      "control": "navigate",
+      "function": "Navigate",
+      "notes": [
+        0
+      ],
+      "led": {
+        "cc": 0,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "knobs",
+      "function": "Knobs",
+      "notes": [
+        1
+      ],
+      "led": {
+        "cc": 1,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "menu",
+      "function": "Menu",
+      "notes": [
+        2
+      ],
+      "led": {
+        "cc": 2,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "matrix",
+      "function": "Matrix",
+      "notes": [
+        3
+      ],
+      "led": {
+        "cc": 3,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "note",
+      "function": "Note",
+      "notes": [
+        4
+      ],
+      "led": {
+        "cc": 4,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "master",
+      "function": "Master",
+      "notes": [
+        5
+      ],
+      "led": {
+        "cc": 5,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "clip",
+      "function": "Clip",
+      "notes": [
+        9
+      ],
+      "led": {
+        "cc": 9,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "mixer",
+      "function": "Mixer",
+      "notes": [
+        11
+      ],
+      "led": {
+        "cc": 11,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "load",
+      "function": "Load",
+      "notes": [
+        35
+      ],
+      "led": {
+        "cc": 35,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "save",
+      "function": "Save",
+      "notes": [
+        36
+      ],
+      "led": {
+        "cc": 36,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "edit",
+      "function": "Edit",
+      "notes": [
+        37
+      ],
+      "led": {
+        "cc": 37,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "erase",
+      "function": "Erase",
+      "notes": [
+        38
+      ],
+      "led": {
+        "cc": 38,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "track_assign_1",
+      "function": "Track assign 1",
+      "notes": [
+        41
+      ],
+      "led": null,
+      "model_specific": false
+    },
+    {
+      "control": "track_assign_2",
+      "function": "Track assign 2",
+      "notes": [
+        42
+      ],
+      "led": null,
+      "model_specific": false
+    },
+    {
+      "control": "track_assign_3",
+      "function": "Track assign 3",
+      "notes": [
+        43
+      ],
+      "led": null,
+      "model_specific": false
+    },
+    {
+      "control": "track_assign_4",
+      "function": "Track assign 4",
+      "notes": [
+        44
+      ],
+      "led": null,
+      "model_specific": false
+    },
+    {
+      "control": "track_assign_5",
+      "function": "Track assign 5",
+      "notes": [
+        45
+      ],
+      "led": null,
+      "model_specific": false
+    },
+    {
+      "control": "track_assign_6",
+      "function": "Track assign 6",
+      "notes": [
+        46
+      ],
+      "led": null,
+      "model_specific": false
+    },
+    {
+      "control": "track_assign_7",
+      "function": "Track assign 7",
+      "notes": [
+        47
+      ],
+      "led": null,
+      "model_specific": false
+    },
+    {
+      "control": "track_assign_8",
+      "function": "Track assign 8",
+      "notes": [
+        48
+      ],
+      "led": null,
+      "model_specific": false
+    },
+    {
+      "control": "shift",
+      "function": "Shift",
+      "notes": [
+        49
+      ],
+      "led": {
+        "cc": 49,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "clip_select",
+      "function": "Track row mode: Select",
+      "notes": [
+        52
+      ],
+      "led": {
+        "cc": 52,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "tap_tempo",
+      "function": "Tap Tempo",
+      "notes": [
+        53
+      ],
+      "led": {
+        "cc": 53,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "data_plus",
+      "function": "Data +",
+      "notes": [
+        54
+      ],
+      "led": {
+        "cc": 54,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "data_minus",
+      "function": "Data \u2212",
+      "notes": [
+        55
+      ],
+      "led": {
+        "cc": 55,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "scene_launch_1",
+      "function": "Scene launch 1",
+      "notes": [
+        56
+      ],
+      "led": {
+        "cc": 56,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "scene_launch_2",
+      "function": "Scene launch 2",
+      "notes": [
+        57
+      ],
+      "led": {
+        "cc": 57,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "scene_launch_3",
+      "function": "Scene launch 3",
+      "notes": [
+        58
+      ],
+      "led": {
+        "cc": 58,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "scene_launch_4",
+      "function": "Scene launch 4",
+      "notes": [
+        59
+      ],
+      "led": {
+        "cc": 59,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "scene_launch_5",
+      "function": "Scene launch 5",
+      "notes": [
+        60
+      ],
+      "led": {
+        "cc": 60,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "scene_launch_6",
+      "function": "Scene launch 6",
+      "notes": [
+        61
+      ],
+      "led": {
+        "cc": 61,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "scene_launch_7",
+      "function": "Scene launch 7",
+      "notes": [
+        62
+      ],
+      "led": {
+        "cc": 62,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "scene_launch_8",
+      "function": "Scene launch 8",
+      "notes": [
+        63
+      ],
+      "led": {
+        "cc": 63,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "undo",
+      "function": "Undo",
+      "notes": [
+        67
+      ],
+      "led": {
+        "cc": 67,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "record",
+      "function": "Record",
+      "notes": [
+        73
+      ],
+      "led": {
+        "cc": 73,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "stop",
+      "function": "Stop",
+      "notes": [
+        81
+      ],
+      "led": {
+        "cc": 81,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "play",
+      "function": "Play",
+      "notes": [
+        82
+      ],
+      "led": {
+        "cc": 82,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "qlink_1_touch",
+      "function": "Q-Link 1 touch",
+      "notes": [
+        83
+      ],
+      "led": null,
+      "model_specific": false
+    },
+    {
+      "control": "qlink_2_touch",
+      "function": "Q-Link 2 touch",
+      "notes": [
+        84
+      ],
+      "led": null,
+      "model_specific": false
+    },
+    {
+      "control": "qlink_3_touch",
+      "function": "Q-Link 3 touch",
+      "notes": [
+        85
+      ],
+      "led": null,
+      "model_specific": false
+    },
+    {
+      "control": "qlink_4_touch",
+      "function": "Q-Link 4 touch",
+      "notes": [
+        86
+      ],
+      "led": null,
+      "model_specific": false
+    },
+    {
+      "control": "qlink_5_touch",
+      "function": "Q-Link 5 touch",
+      "notes": [
+        87
+      ],
+      "led": null,
+      "model_specific": false
+    },
+    {
+      "control": "qlink_6_touch",
+      "function": "Q-Link 6 touch",
+      "notes": [
+        88
+      ],
+      "led": null,
+      "model_specific": false
+    },
+    {
+      "control": "qlink_7_touch",
+      "function": "Q-Link 7 touch",
+      "notes": [
+        89
+      ],
+      "led": null,
+      "model_specific": false
+    },
+    {
+      "control": "qlink_8_touch",
+      "function": "Q-Link 8 touch",
+      "notes": [
+        90
+      ],
+      "led": null,
+      "model_specific": false
+    },
+    {
+      "control": "mute",
+      "function": "Mute",
+      "notes": [
+        91
+      ],
+      "led": {
+        "cc": 91,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "solo",
+      "function": "Solo",
+      "notes": [
+        92
+      ],
+      "led": {
+        "cc": 92,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "record_arm",
+      "function": "Track row mode: Record arm",
+      "notes": [
+        93
+      ],
+      "led": {
+        "cc": 93,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "clip_stop",
+      "function": "Track row mode: Clip stop",
+      "notes": [
+        94
+      ],
+      "led": {
+        "cc": 94,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "stop_all_clips",
+      "function": "Stop all clips",
+      "notes": [
+        95
+      ],
+      "led": {
+        "cc": 95,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "track_select_1",
+      "function": "Track select 1",
+      "notes": [
+        96
+      ],
+      "led": null,
+      "model_specific": false
+    },
+    {
+      "control": "track_select_2",
+      "function": "Track select 2",
+      "notes": [
+        97
+      ],
+      "led": null,
+      "model_specific": false
+    },
+    {
+      "control": "track_select_3",
+      "function": "Track select 3",
+      "notes": [
+        98
+      ],
+      "led": null,
+      "model_specific": false
+    },
+    {
+      "control": "track_select_4",
+      "function": "Track select 4",
+      "notes": [
+        99
+      ],
+      "led": null,
+      "model_specific": false
+    },
+    {
+      "control": "track_select_5",
+      "function": "Track select 5",
+      "notes": [
+        100
+      ],
+      "led": null,
+      "model_specific": false
+    },
+    {
+      "control": "track_select_6",
+      "function": "Track select 6",
+      "notes": [
+        101
+      ],
+      "led": null,
+      "model_specific": false
+    },
+    {
+      "control": "track_select_7",
+      "function": "Track select 7",
+      "notes": [
+        102
+      ],
+      "led": null,
+      "model_specific": false
+    },
+    {
+      "control": "track_select_8",
+      "function": "Track select 8",
+      "notes": [
+        103
+      ],
+      "led": null,
+      "model_specific": false
+    },
+    {
+      "control": "keypad_enter",
+      "function": "Keypad Enter",
+      "notes": [
+        111
+      ],
+      "led": null,
+      "model_specific": false
+    },
+    {
+      "control": "cursor_up",
+      "function": "Cursor Up",
+      "notes": [
+        112
+      ],
+      "led": {
+        "cc": 112,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "cursor_down",
+      "function": "Cursor Down",
+      "notes": [
+        113
+      ],
+      "led": {
+        "cc": 113,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "cursor_left",
+      "function": "Cursor Left",
+      "notes": [
+        114
+      ],
+      "led": {
+        "cc": 114,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "cursor_right",
+      "function": "Cursor Right",
+      "notes": [
+        115
+      ],
+      "led": {
+        "cc": 115,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "launch",
+      "function": "Launch",
+      "notes": [
+        116
+      ],
+      "led": {
+        "cc": 116,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "step_seq",
+      "function": "Step Sequencer mode",
+      "notes": [
+        117
+      ],
+      "led": {
+        "cc": 117,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "arp",
+      "function": "Arpeggiator",
+      "notes": [
+        118
+      ],
+      "led": {
+        "cc": 118,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "copy",
+      "function": "Copy",
+      "notes": [
+        122
+      ],
+      "led": {
+        "cc": 122,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "crossfader_assign_a",
+      "function": "Crossfader assign A",
+      "notes": [
+        123
+      ],
+      "led": {
+        "cc": 123,
+        "channel": 1
+      },
+      "model_specific": false
+    },
+    {
+      "control": "crossfader_assign_b",
+      "function": "Crossfader assign B",
+      "notes": [
+        124
+      ],
+      "led": {
+        "cc": 124,
+        "channel": 1
+      },
+      "model_specific": false
+    }
+  ],
+  "lights": []
+}

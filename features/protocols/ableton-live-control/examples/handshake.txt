@@ -1,0 +1,40 @@
+# Session handshake and keep-alive
+#
+# CONSTRUCTED EXAMPLE - built by hand from the protocol specification and checked
+# against mpc_live_control.py. It is not a capture from a real unit.
+#
+# Unit: MPC-family, model ID 3B. Direction is shown from the host's point of view.
+# See ../docs/protocol-overview.md section 5.
+
+# 1. The user enters Ableton Live Control mode. MPC announces itself with an
+#    unsolicited pong (no payload) and repeats it every 1000 ms until it hears
+#    from the host.
+RX  F0 47 00 3B 01 F7
+#   F0          SysEx start
+#      47       manufacturer
+#         00    device ID (always 00 from MPC)
+#            3B model ID of this unit
+#               01  message ID: pong
+#                  F7  SysEx end
+
+# 2. The host pings. It does not have to know the model ID yet, so it uses the
+#    broadcast ID 7F. "12 34" is an arbitrary payload chosen by the host.
+TX  F0 47 00 7F 00 12 34 F7
+#            7F       broadcast model ID
+#               00    message ID: ping
+#                  12 34  payload (optional, any 7-bit bytes)
+
+# 3. MPC replies with the same bytes, substituting device ID 00, its real
+#    model ID and message ID 01. The host now knows it is talking to model 3B,
+#    and MPC removes its "Waiting for communication" overlay.
+RX  F0 47 00 3B 01 12 34 F7
+
+# 4. The host sends its full state dump (see clip-grid-update.txt for a
+#    fragment), addressing all SysEx to model 3B from now on.
+
+# 5. Keep-alive. MPC declares the link offline after 5000 ms without a ping or
+#    another recognised message, so the host pings periodically.
+TX  F0 47 00 3B 00 00 01 F7
+RX  F0 47 00 3B 01 00 01 F7
+TX  F0 47 00 3B 00 00 02 F7
+RX  F0 47 00 3B 01 00 02 F7

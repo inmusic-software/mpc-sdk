@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<MPCVObject>
+  <Version>
+    <File_Version>1.4</File_Version>
+    <Application>MPC-V</Application>
+    <Application_Version>1.5.1.1</Application_Version>
+    <Platform>OSX</Platform>
+  </Version>
+  <MidiController>
+    <Bank number="0">
+      <Mapping control="Pad 1">
+        <type>1</type>
+        <midiChannel>9</midiChannel>
+        <Data1>36</Data1>
+        <LightLED>2</LightLED>
+        <QLinkMode>0</QLinkMode>
+        <QLinkTouchSense>False</QLinkTouchSense>
+        <QLinkTouchNote>0</QLinkTouchNote>
+        <QLinkLow>0</QLinkLow>
+        <QLinkHigh>0</QLinkHigh>
+        <ButtonToggle>False</ButtonToggle>
+        <PadVelocity>True</PadVelocity>
+        <PadAftertouch>0</PadAftertouch>
+      </Mapping>
+      <Mapping control="Q-Link 1">
+        <type>2</type>
+        <midiChannel>0</midiChannel>
+        <Data1>74</Data1>
+        <LightLED>2</LightLED>
+        <QLinkMode>0</QLinkMode>
+        <QLinkTouchSense>True</QLinkTouchSense>
+        <QLinkTouchNote>0</QLinkTouchNote>
+        <QLinkLow>0</QLinkLow>
+        <QLinkHigh>127</QLinkHigh>
+        <ButtonToggle>False</ButtonToggle>
+        <PadVelocity>False</PadVelocity>
+        <PadAftertouch>0</PadAftertouch>
+      </Mapping>
+      <Mapping control="Step Seq">
+        <type>0</type>
+        <midiChannel>0</midiChannel>
+        <Data1>80</Data1>
+        <LightLED>1</LightLED>
+        <QLinkMode>0</QLinkMode>
+        <QLinkTouchSense>False</QLinkTouchSense>
+        <QLinkTouchNote>0</QLinkTouchNote>
+        <QLinkLow>0</QLinkLow>
+        <QLinkHigh>0</QLinkHigh>
+        <ButtonToggle>True</ButtonToggle>
+        <PadVelocity>False</PadVelocity>
+        <PadAftertouch>0</PadAftertouch>
+      </Mapping>
+    </Bank>
+  </MidiController>
+</MPCVObject>

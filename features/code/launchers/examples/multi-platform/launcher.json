@@ -1,0 +1,5 @@
+{
+    "name": "Platform Report",
+    "file32": "bin/report-32.sh",
+    "file64": "bin/report-64.sh"
+}

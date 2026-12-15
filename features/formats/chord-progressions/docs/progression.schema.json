@@ -1,0 +1,94 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "MPC progression file (.progression)",
+    "description": "Strict schema for MPC chord progression files. MPC's own parser is more lenient (see file-format.md); a file that validates against this schema loads exactly as written.",
+    "type": "object",
+    "required": ["progression"],
+    "additionalProperties": false,
+    "properties": {
+        "progression": {
+            "type": "object",
+            "required": ["name", "rootNote", "scale", "recordingOctave", "chords"],
+            "additionalProperties": false,
+            "properties": {
+                "name": {
+                    "description": "Display name and unique identity of the progression. A later-loaded progression with the same name replaces the earlier one.",
+                    "type": "string",
+                    "minLength": 1
+                },
+                "rootNote": {
+                    "description": "Key the chords are written in. Flats are read as the enharmonic sharp.",
+                    "$ref": "#/$defs/noteName"
+                },
+                "scale": {
+                    "description": "Scale that accompanies the progression. Matched case-insensitively by MPC; unknown values are read as Major.",
+                    "enum": [
+                        "Chromatic",
+                        "Major",
+                        "Natural Minor",
+                        "Harmonic Minor",
+                        "Pentatonic Major",
+                        "Pentatonic Minor",
+                        "Dorian",
+                        "Phrygian",
+                        "Lydian",
+                        "Mixolydian",
+                        "Aeolian",
+                        "Locrian",
+                        "Blues",
+                        "Flamenco",
+                        "Gypsy",
+                        "Hungarian Gypsy",
+                        "Persian",
+                        "Major Bebop",
+                        "Whole Tone"
+                    ]
+                },
+                "recordingOctave": {
+                    "description": "Octave the chord data sits in, where MIDI note 60 is C3 (octave = floor(note / 12) - 2).",
+                    "type": "integer",
+                    "minimum": -2,
+                    "maximum": 8
+                },
+                "chords": {
+                    "description": "Chords in pad order. The first chord is treated as the start of the progression for bank layout.",
+                    "type": "array",
+                    "minItems": 1,
+                    "items": { "$ref": "#/$defs/chord" }
+                }
+            }
+        }
+    },
+    "$defs": {
+        "noteName": {
+            "type": "string",
+            "pattern": "^[A-G][#b]?$"
+        },
+        "chord": {
+            "type": "object",
+            "required": ["name", "role", "notes"],
+            "additionalProperties": false,
+            "properties": {
+                "name": {
+                    "description": "Pad label: note, optional suffix of up to 6 ASCII letters/digits that does not start with 'b' or 'B', optional '/bass note'.",
+                    "type": "string",
+                    "pattern": "^[A-G][#b]?([AC-Zac-z0-9][A-Za-z0-9]{0,5})?(/[A-G][#b]?)?$"
+                },
+                "role": {
+                    "description": "Pad colour: Root = primary, Normal = secondary, AboveRoot/BelowRoot = tertiary.",
+                    "enum": ["Root", "Normal", "AboveRoot", "BelowRoot"]
+                },
+                "notes": {
+                    "description": "Absolute MIDI note numbers sounded by the pad (60 = C3).",
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 127
+                    }
+                }
+            }
+        }
+    }
+}

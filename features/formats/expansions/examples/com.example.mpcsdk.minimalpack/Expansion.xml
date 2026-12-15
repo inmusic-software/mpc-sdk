@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<expansion version="2.0.0.0">
+  <identifier>com.example.mpcsdk.minimalpack</identifier>
+  <title>SDK Minimal Pack</title>
+  <manufacturer>Example Audio</manufacturer>
+  <version>1.0.0.0</version>
+  <type>drum</type>
+  <priority>50</priority>
+  <img>Expansion.png</img>
+  <description>Skeleton expansion from the MPC SDK. Replace the placeholder files with real content.</description>
+  <separator>-</separator>
+</expansion>

@@ -1,0 +1,26 @@
+{
+    "progression": {
+        "name": "SDK-Minor Sixteen",
+        "rootNote": "A",
+        "scale": "Natural Minor",
+        "recordingOctave": 2,
+        "chords": [
+            { "name": "Amin",    "role": "Root",      "notes": [33, 45, 52, 57, 60] },
+            { "name": "Bdim",    "role": "Normal",    "notes": [35, 47, 50, 53, 59] },
+            { "name": "C",       "role": "Normal",    "notes": [36, 48, 52, 55, 60] },
+            { "name": "Dmin",    "role": "AboveRoot", "notes": [38, 50, 53, 57, 62] },
+            { "name": "Emin",    "role": "AboveRoot", "notes": [40, 52, 55, 59, 64] },
+            { "name": "F",       "role": "Normal",    "notes": [41, 53, 57, 60, 65] },
+            { "name": "G",       "role": "BelowRoot", "notes": [43, 55, 59, 62, 67] },
+            { "name": "Amin/C",  "role": "Normal",    "notes": [36, 48, 52, 57, 60] },
+            { "name": "Amin7",   "role": "Root",      "notes": [33, 45, 52, 55, 60, 64] },
+            { "name": "Bmin7b5", "role": "Normal",    "notes": [35, 47, 50, 53, 57] },
+            { "name": "Cmaj7",   "role": "Normal",    "notes": [36, 48, 52, 55, 59] },
+            { "name": "Dmin9",   "role": "AboveRoot", "notes": [38, 50, 53, 57, 60, 64] },
+            { "name": "Emin7",   "role": "AboveRoot", "notes": [40, 52, 55, 59, 62] },
+            { "name": "Fmaj7",   "role": "Normal",    "notes": [41, 53, 57, 60, 64] },
+            { "name": "G7",      "role": "BelowRoot", "notes": [43, 55, 59, 62, 65] },
+            { "name": "E7/G#",   "role": "Normal",    "notes": [44, 52, 56, 59, 62] }
+        ]
+    }
+}
